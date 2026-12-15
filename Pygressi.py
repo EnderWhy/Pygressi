@@ -48,7 +48,7 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolb
 VERSION = "alpha 0.0.1"
 
 # =====================================================================
-# 1. MOTEUR DE DONNÉES & PARSEUR / SÉRIALISEUR .RW3
+# 1. mpoteur de données & parseur / sérialiseur .rw3
 # =====================================================================
 class PageExperience:
     """Représente une page d'expérience Pygressi."""
