@@ -47,9 +47,9 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolb
 # VERSION = "[lettre grecque] [numéro de version].[numéro de sous-version].[numéro de build]"
 VERSION = "alpha 0.0.1"
 
-# =====================================================================
-# 1. mpoteur de données & parseur / sérialiseur .rw3
-# =====================================================================
+#===================================================#
+# 1. moteur de données & parseur / sérialiseur .rw3 #
+#===================================================#
 class PageExperience:
     """Représente une page d'expérience Pygressi."""
     def __init__(self, nom="Page 1"):
@@ -165,9 +165,9 @@ def ecrire_fichier_rw3(filepath, page):
     with open(filepath, "w", encoding="latin-1", errors="replace", newline="\r\n") as f:
         f.write("\n".join(lignes) + "\n")
 
-# =====================================================================
-# PYGRESSI
-# =====================================================================
+#============================#
+#          PYGRESSI          #
+#============================#
 class PygressiApp(tk.Toplevel):
     def _definir_icone_personnalisee(self):
         fig_ico, ax_ico = plt.subplots(figsize=(1.28, 1.28), dpi=100)
@@ -246,9 +246,9 @@ class PygressiApp(tk.Toplevel):
         root_temp.quit()
         root_temp.destroy()
 
-    # -----------------------------------------------------------------
-    # BARRE DE MENUS SUPÉRIEURE
-    # -----------------------------------------------------------------
+    #-----------------------------------#
+    #          BARRE DES MENUS          #
+    #-----------------------------------#
     def _construire_menus(self):
         menubar = tk.Frame(self, bg="#F0F0F0", bd=1, relief=tk.FLAT)
         menubar.pack(side=tk.TOP, fill=tk.X)
