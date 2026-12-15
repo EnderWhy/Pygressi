@@ -1,9 +1,9 @@
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox, simpledialog
 
-# --- AFFICHAGE IMMÉDIAT DU SPLASH SCREEN ---
+# splash screen
 root_temp = tk.Tk()
-root_temp.withdraw()  # Cache la fenêtre principale pendant le chargement
+root_temp.withdraw()  # cache la fenêtre principale pendant le chargement
 
 splash = tk.Toplevel(root_temp)
 splash.overrideredirect(True)
@@ -33,7 +33,6 @@ tk.Label(zone_texte, text="Ouverture de Pygressi en cours...", font=("Segoe UI",
 
 splash.update()
 
-# --- CHARGEMENT DES BIBLIOTHÈQUES LOURDES ---
 import re
 import os
 import io
@@ -44,7 +43,7 @@ from scipy.fft import rfft, rfftfreq
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
 
-# --- VERSION DE L'APPLICATION ---
+# version de l'application
 # VERSION = "[lettre grecque] [numéro de version].[numéro de sous-version].[numéro de build]"
 VERSION = "alpha 0.0.1"
 
